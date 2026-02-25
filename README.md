@@ -8,7 +8,8 @@ Right now I'm deep into AI-native development: RAG pipelines, LLM-driven BI, age
 
 ### What I'm working on
 
-- 🦞 Contributing to [OpenClaw](https://github.com/openclaw/openclaw) — open-source AI agent platform. 4+ PRs merged, actively contributing across Telegram, Discord, memory, and config subsystems
+- 🦞 I use [OpenClaw](https://github.com/openclaw/openclaw) a lot. When I hit sharp edges, I try to fix them and upstream the changes (mostly stability + messaging/tooling behavior).  
+  PRs: https://github.com/openclaw/openclaw/pulls?q=is%3Apr+author%3Afrankekn
 - 🛩️ Building an airline simulation with 1,000+ commits, developed entirely by AI agents
 - 🏗️ Solo-building enterprise systems: BI + RAG, ERP data hubs, AI content pipelines, smart grading engines
 
